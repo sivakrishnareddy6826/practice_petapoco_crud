@@ -1,0 +1,6 @@
+@practicepetapoco_HostAddress = http://localhost:5030
+
+GET {{practicepetapoco_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

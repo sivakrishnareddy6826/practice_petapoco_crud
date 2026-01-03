@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/practicepetapoco/.vs/practicepetapoco
+/practicepetapoco/bin/Debug/net8.0
+/practicepetapoco/obj
